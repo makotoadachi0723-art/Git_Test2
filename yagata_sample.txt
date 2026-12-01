@@ -1,4 +1,6 @@
-sample
+sampleこんにちは！
+これはGitHubの練習です。
+初めてのファイル編集です。
 test
 sample
 test
