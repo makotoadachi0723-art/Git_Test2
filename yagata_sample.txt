@@ -4,3 +4,6 @@ sampleこんにちは！
 
 
 これはpractice-branchで編集しました！
+
+
+practice-branchで文章を追加
