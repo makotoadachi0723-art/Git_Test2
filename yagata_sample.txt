@@ -1,10 +1,8 @@
 sample
 elpmas
-=======
 sampleこんにちは！
 これはGitHubの練習です。
 初めてのファイル編集です。
->>>>>>> 17140e797e58f7f3fc03db9b98e79bfca3c9a57b
 test
 tset
 sample
