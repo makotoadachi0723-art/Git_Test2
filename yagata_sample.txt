@@ -1,9 +1,6 @@
 sampleこんにちは！
 これはGitHubの練習です。
 初めてのファイル編集です。
-test
-sample
-test
-sample
-test
-sample
+
+
+これはpractice-branchで編集しました！
